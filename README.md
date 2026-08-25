@@ -353,14 +353,3 @@ pharmaguard-1/
 ├── netlify.toml
 └── README.md
 ```
-
-## Team
-
-- Natasha Agarwal
-- Disha Kurkuri
-- Disha R Rao
-- Harsh Bhushan
-
-
-
-**Note**: This application is for educational and research purposes. Clinical decisions should always be made in consultation with qualified healthcare professionals.
